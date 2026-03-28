@@ -1,0 +1,38 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #020B18;
+  font-family: 'Urbanist', sans-serif;
+  color: #EEF4FF;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@keyframes heroIn { from { opacity:0; transform:translateY(40px); } to { opacity:1; transform:translateY(0); } }
+@keyframes blink { 0%,100%{opacity:1} 50%{opacity:0} }
+@keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:0.5;transform:scale(1.35)} }
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: #020B18; }
+::-webkit-scrollbar-thumb { background: linear-gradient(#1351B4,#2D7EFF); border-radius: 3px; }
+::selection { background: rgba(45,126,255,0.28); color: #EEF4FF; }
+
+a {
+  transition: all 0.2s;
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Base styles for buttons and inputs if needed */
+button {
+  font-family: inherit;
+}
